@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collapsible Sidebar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <span class="logo-text">Brand Pro</span>
+            </div>
+            <button class="toggle-btn" id="toggleBtn">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+        </div>
+        <nav class="sidebar-menu">
+            <ul>
+                <li>
+                    <a href="#" class="active">
+                        <i class="fas fa-home"></i>
+                        <span class="link-text">Dashboard</span>
+                        <span class="tooltip">Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-chart-line"></i>
+                        <span class="link-text">Analytics</span>
+                        <span class="tooltip">Analytics</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-envelope"></i>
+                        <span class="link-text">Messages</span>
+                        <span class="tooltip">Messages</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-users"></i>
+                        <span class="link-text">Team</span>
+                        <span class="tooltip">Team</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-folder"></i>
+                        <span class="link-text">Projects</span>
+                        <span class="tooltip">Projects</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-calendar"></i>
+                        <span class="link-text">Calendar</span>
+                        <span class="tooltip">Calendar</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-cog"></i>
+                        <span class="link-text">Settings</span>
+                        <span class="tooltip">Settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fas fa-user"></i>
+                        <span class="link-text">Profile</span>
+                        <span class="tooltip">Profile</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <main class="main-content">
+        <h1>Welcome Back!</h1>
+        <p>Experience the enhanced collapsible sidebar with smooth animations, modern design, and improved user experience.</p>
+        
+        <div class="content-card">
+            <h2 style="color: #1e293b; margin-bottom: 1rem;">Enhanced Features</h2>
+            <ul style="color: #64748b; line-height: 1.8;">
+                <li>✨ Modern gradient design with glassmorphism effects</li>
+                <li>🎯 Smooth cubic-bezier animations</li>
+                <li>💡 Tooltips when sidebar is collapsed</li>
+                <li>📱 Improved mobile responsiveness</li>
+                <li>🎨 Hover effects with shimmer animations</li>
+                <li>⚡ Better toggle button with visual feedback</li>
+                <li>🔄 Active state indicators</li>
+                <li>📐 Consistent spacing and typography</li>
+            </ul>
+        </div>
+        
+        <div class="content-card">
+            <h2 style="color: #1e293b; margin-bottom: 1rem;">Interactive Elements</h2>
+            <p style="color: #64748b;">Click the toggle button to experience the smooth sidebar collapse animation. Hover over menu items to see the enhanced interaction effects and tooltips when collapsed.</p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
